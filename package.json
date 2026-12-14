@@ -13,5 +13,8 @@
     "dotenv": "^17.1.0",
     "prismarine-auth": "^2.7.0"
   },
-  "description": ""
+  "description": "",
+  "allowScripts": {
+    "raknet-native@1.2.3": true
+  }
 }
